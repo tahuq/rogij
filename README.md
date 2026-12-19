@@ -21,7 +21,7 @@ Line continuation with leading whitespace is a Python configparser feature. That
 ## Quick start
 
 ```sh
-python -m rogij sample.ini
+python3 src/main.py sample.ini
 ```
 
 From code:
